@@ -90,6 +90,7 @@ section>.wrap{padding-block:80px}
 .ticks{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}
 .ticks div{border-top:3px solid var(--green);padding-top:14px}
 .ticks p{margin-top:6px}
+.four{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:36px}
 .blue{background:var(--blue);color:#fff}
 .blue h2,.blue h3{color:#fff}
 .blue a{color:#fff}
@@ -178,7 +179,7 @@ footer p{padding:4px 0}
   .art img{width:210px}
   section>.wrap{padding-block:52px}
   .head .wrap{padding-block:40px}
-  .steps,.share,.pairs,.ticks,.six,.tools,.two,.pair,.side,.plans,.ways,footer .wrap{grid-template-columns:minmax(0,1fr)}
+  .steps,.four,.share,.pairs,.ticks,.six,.tools,.two,.pair,.side,.plans,.ways,footer .wrap{grid-template-columns:minmax(0,1fr)}
   .two,.pair,.ways{gap:36px}
   .side{gap:20px}
   .share>div{padding:26px 22px}
@@ -195,5 +196,5 @@ footer p{padding:4px 0}
   .dock .btn{padding-inline:8px}
 }
 @media(max-width:480px){.top .rev{display:none}}
-@media(min-width:761px) and (max-width:1120px){.steps{grid-template-columns:1fr 1fr}}
+@media(min-width:761px) and (max-width:1120px){.steps,.four{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
